@@ -17,8 +17,8 @@ let package = Package(
         .library(name: "MusicDisplayKitVexAdapter", targets: ["MusicDisplayKitVexAdapter"]),
     ],
     dependencies: [
-        .package(path: "../work/VexFoundation"),
-        .package(url: "https://github.com/migueldeicaza/ZIPFoundation.git", from: "0.9.0"),
+        .package(url: "https://github.com/migueldeicaza/VexFoundation.git", branch: "main"),
+        .package(url: "https://github.com/weichsel/ZIPFoundation.git", from: "0.9.0"),
     ],
     targets: [
         .target(name: "MusicDisplayKitCore"),
